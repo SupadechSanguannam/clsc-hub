@@ -2,6 +2,7 @@
 // A release needs only index.html (2 build numbers) + version.txt. A new picture or font: add it to ASSETS too.
 var PRE='clsc-hub-';
 var ASSETS=['hub-logo.png'].concat([300,400,600,700].reduce(function(a,w){return a.concat('fonts/sarabun-thai-'+w+'.woff2','fonts/sarabun-latin-'+w+'.woff2')},[]));
+ASSETS=ASSETS.concat(['base','seven','fw-gold','fw-green','fw-orange','fw-white'].map(function(n){return'ny/'+n+'.webp'}),[300,400,500,600].map(function(w){return'fonts/hanken-'+w+'.woff2'}),[400,500,600].map(function(w){return'fonts/anuphan-'+w+'.woff2'}));
 var pulling=null;
 
 function get(url,ms){
